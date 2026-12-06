@@ -1,12 +1,5 @@
 ## Welcome!
 I am a Full-Stack Developer focusing on Python and Java (Back-End), HTML, CSS and JS (Web Front-End)
-<div>
-
-  <img  height="160em" src="https://github-readme-stats.vercel.app/api?username=feabreulima&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img align="right" height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=feabreulima&layout=compact&langs_count=16&theme=algolia"/>
-</div>
-<br>
-
 <div  align="center"> 
   <div style="display: inline_block"><br>
     <h1 align="center">Technologies</h1>
@@ -19,10 +12,10 @@ I am a Full-Stack Developer focusing on Python and Java (Back-End), HTML, CSS an
 
 
   <h1 align="center">Social networks</h1>
-    <a href = "mailto: felipeabreu3731@gmail.com">
+    <a href = "mailto: felipeabreu3709@gmail.com">
       <img width="30" src="gmail.svg">
     </a>
-    <a href = "https://www.linkedin.com/in/felipe-abreu-14b24b260/">
+    <a href = "https://www.linkedin.com/in/felipe-abreu-/">
       <img width="25" src="linkedin.svg">
     </a>
 </div>
